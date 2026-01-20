@@ -1,0 +1,6 @@
+name: XFarmer
+version: '1.0-SNAPSHOT'
+main: org.xfurkanadenia.xFarmer.XFarmer
+api-version: '1.21'
+prefix: XFarmer
+authors: [ xFurkanAdenia ]
